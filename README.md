@@ -1,4 +1,4 @@
-## Airbnb Power BI Dashboard – README
+## Airbnb Insights Power BI Dashboard – README
 # 📌 Project Overview
 This Power BI project provides a detailed analysis of Airbnb listings to uncover patterns in market presence, property types, pricing, and host behavior. Interactive visualizations help users explore data dynamically across various dimensions such as location, room type, and host profiles.
 
@@ -92,15 +92,13 @@ Hosts like Michael and David stand out with the highest number of reviews, refle
 
 ### 📸 Dashboard Preview
 
-![Airbnb Dashboard Screenshot](INSIGHTS.PNG)
-
 ![Dashboard Screenshot](AIRBNB%2001.PNG)
 
 ![Dashboard Screenshot](AIRBNB%2002.PNG)
 
 ![Dashboard Screenshot](AIRBNB%2003.PNG)
 
-
+![Airbnb Dashboard Screenshot](INSIGHTS.PNG)
 
 
 
